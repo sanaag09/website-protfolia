@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills</title>
+
+    <!-- ICONS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI', sans-serif;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:#0f172a;
+            color:#fff;
+        }
+
+        /* NAVBAR */
+        .navbar{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 10%;
+            background:rgba(0,0,0,0.5);
+            backdrop-filter:blur(10px);
+            position:sticky;
+            top:0;
+            z-index:1000;
+        }
+
+        .logo{
+            font-size:20px;
+            font-weight:bold;
+        }
+
+        .logo span{
+            color:#38bdf8;
+        }
+        .logo-image{
+            width: 250px;
+            height: 100px;
+            object-fit: contain;
+            margin-right: 10px;
+        }
+
+        .nav-links{
+            list-style:none;
+            display:flex;
+            gap:20px;
+        }
+
+        .nav-links a{
+            text-decoration:none;
+            color:#fff;
+            transition:0.3s;
+        }
+
+        .nav-links a:hover{
+            color:#38bdf8;
+        }
+
+        /* SKILLS */
+        .skills{
+            padding:100px 10% 60px;
+            text-align:center;
+        }
+
+        .skills h2{
+            font-size:35px;
+            margin-bottom:40px;
+            color:#38bdf8;
+        }
+
+        .skills-grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:30px;
+        }
+
+        .skills-card{
+            background:rgba(255,255,255,0.05);
+            padding:25px;
+            border-radius:15px;
+            backdrop-filter:blur(10px);
+            transition:0.3s;
+            box-shadow:0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .skills-card:hover{
+            transform:translateY(-10px) scale(1.03);
+            box-shadow:0 15px 35px rgba(56,189,248,0.4);
+        }
+
+        .skills-card i{
+            font-size:40px;
+            color:#38bdf8;
+            margin-bottom:15px;
+        }
+
+        .skills-card h3{
+            margin-bottom:10px;
+        }
+
+        .skills-card p{
+            color:#cbd5f5;
+            line-height:1.5;
+        }
+
+        /* FOOTER */
+        footer{
+            text-align:center;
+            padding:20px;
+            background:#020617;
+            margin-top:40px;
+        }
+
+        /* MOBILE */
+        @media(max-width:768px){
+            .navbar{
+                flex-direction:column;
+                gap:10px;
+            }
+
+            .nav-links{
+                flex-direction:column;
+                align-items:center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <img src="Minimalist_tech_logo_design-removebg-preview.png" class="logo-image" alt="logo">
+    </a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html" style="color:#38bdf8;">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="skills" class="skills">
+    <h2>Technical Expertise</h2>
+
+    <div class="skills-grid">
+
+        <div class="skills-card">
+            <i class="fa-solid fa-code"></i>
+            <h3>Frontend Development</h3>
+            <p>React, Vue, JavaScript, HTML5, CSS3</p>
+        </div>
+
+        <div class="skills-card">
+            <i class="fa-solid fa-server"></i>
+            <h3>Backend Development</h3>
+            <p>Node.js, Python, Express, MongoDB, SQL</p>
+        </div>
+
+        <div class="skills-card">
+            <i class="fa-solid fa-paintbrush"></i>
+            <h3>UI/UX Design</h3>
+            <p>Figma, Adobe XD, Sketch, Prototyping, User Testing</p>
+        </div>
+
+        <div class="skills-card">
+            <i class="fa-solid fa-shield-halved"></i>
+            <h3>Cybersecurity</h3>
+            <p>Network Security, Ethical Hacking, Data Protection</p>
+        </div>
+
+        <div class="skills-card">
+           <i class="fa-solid fa-laptop-code"></i>
+           <h3>Software Engineering</h3>
+           <p>
+            Data Structures & Algorithms, OOP, Git & GitHub, 
+            Software Development Life Cycle (SDLC), 
+            Testing & Debugging, API Development
+            </p>
+        </div>
+
+        <div class="skills-card">
+           <i class="fa-solid fa-network-wired"></i>
+           <h3>Networking</h3>
+           <p>
+            TCP/IP, DNS, Routing & Switching, Network Security, 
+            Troubleshooting, LAN/WAN
+            </p>
+        <div class="bar">
+        <div class="progress" style="width:75%"></div>
+        </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Eng Salah Mohamed | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
